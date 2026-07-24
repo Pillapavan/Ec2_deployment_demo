@@ -1,0 +1,14 @@
+{
+  "name": "aws-first-node-app",
+  "version": "1.0.0",
+  "description": "My first Node.js project deployed on AWS EC2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Pavan",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
